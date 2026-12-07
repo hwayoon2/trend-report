@@ -1,0 +1,349 @@
+{
+ "start": "2026-11-30",
+ "end": "2026-12-06",
+ "crunchbase": {
+  "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+  "title": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+  "note": "12/4 발행(대상 주 안), 미국 기업 대상 주간 Top 10입니다. 기사에 집계 기간은 명시돼 있지 않고 'this week'로만 적혀 있어, 딜 발표일(12/1~12/4)로 대상 주임을 확인했습니다. Top 10은 이 목록 그대로이며 공동 1위(Baseten·Cognition), 공동 6위(Eon·Panthalassa), 공동 8위(Nuvacore·Antidote Health)가 있습니다."
+ },
+ "headline": "Baseten $3B·Cognition $3B 이상이 이끈 주간, AI 추론 인프라·코딩 에이전트·Jeff Dean의 $1.2B 시드·미사일 양산이 Top 10 합계 약 $9.1B",
+ "lead": "상위 2건이 합계의 66%, 상위 3건이 약 80%를 차지합니다. 10건 중 5건이 AI(추론 인프라·코딩 에이전트·연구랩·AI 데이터·AI 칩)로 합계 약 $7.65B(Top 10의 84%)이고, 여기에 AI 데이터센터용 전력 Panthalassa까지 넣으면 AI 인프라 색이 더 짙습니다. 두 번째 축은 국방(Covenant)과 로봇(TerraFirma), 의료기기·헬스(Vdyne·Antidote)입니다.",
+ "top_sector": "AI 5건",
+ "top_sector_note": "최다 섹터 (추론·코딩 에이전트·연구랩·데이터·칩)",
+ "trends": [
+  "<b>AI 인프라의 병목이 '모델'에서 '모델을 굴리는 층'으로 옮겨갔습니다.</b> 추론(inference, 학습된 모델을 실제 서비스에서 돌리는 일) 플랫폼 Baseten이 6개월 만에 밸류를 $13B에서 $30B로 올렸고, 전력(Panthalassa)·CPU(Nuvacore)·데이터 계층(Eon)까지 '모델 아래 층'에 돈이 들어갔습니다.",
+  "<b>AI 코딩은 이제 '매출로 증명하는 1등 시장'이 됐습니다.</b> Cognition이 연환산 매출(ARR) $1.4B 이상(회사 주장)을 근거로 3개월 만에 밸류를 $48B에서 $78B로 올렸습니다. SpaceX가 경쟁사 Cursor를 $60B에 인수한 직후라, 독립을 택한 마지막 대형 주자에게 자금이 몰린 모양새입니다.",
+  "<b>'스타 연구자 랩'은 시드부터 10억 달러입니다.</b> Jeff Dean 등 구글 출신 4인이 만든 Discovery Loop이 제품 공개 없이 $1.2B 시드를 받았습니다. 10월 Flapping Airplanes($1B Series A)에 이은 같은 계열 딜로, 팀의 이력 자체가 투자 논리입니다.",
+  "<b>국방·하드테크는 '양산 전 밸류'를 받는 국면입니다.</b> Covenant는 스텔스 해제 3개월 만에 $4B 밸류로 $500M을 받았지만 양산은 2027년 1분기 시작 예정입니다. 로봇 건설 TerraFirma도 Series A 5개월 만에 $290M(밸류 $2.9B)을 받아, 실적보다 확장 속도에 베팅하는 자금이 이어집니다."
+ ],
+ "deals": [
+  {
+   "rank": 1,
+   "rank_estimated": false,
+   "name": "Baseten",
+   "site": "https://www.baseten.co",
+   "sector": "AI 추론 인프라",
+   "amount_m": 3000,
+   "round": "Series G",
+   "valuation": "$30B (두 트랑슈 중 높은 쪽, 낮은 쪽은 $26B)",
+   "lead": "Sands Capital, Altimeter Capital",
+   "hq": "미국 샌프란시스코",
+   "what": "기업이 AI 모델을 실제 서비스에 올려 돌릴 때 필요한 '추론(inference)' 인프라를 대신 운영해 주는 회사입니다. 비유하자면 AI 모델용 발전소·송전망입니다. 고객은 AI 기능을 제품에 넣는 소프트웨어 기업이고, Canva·Cognition·Coinbase·Datadog·HubSpot이 TechCrunch가 꼽은 대표 고객입니다. 돈은 사용량 기반의 모델 서빙 요금에서 벌고, 최근에는 AI 게이트웨이·가드레일·에이전트용 샌드박스(Grid)와 자사 데이터로 오픈 웨이트 모델을 추가 학습시키는 Loops로 제품을 넓히고 있습니다. 창업자 정보는 이번에 확인한 출처에 없습니다 [미확인].",
+   "funding": "Sands Capital과 Altimeter Capital이 리드했습니다. Nvidia, CapitalG, Battery, BOND, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Sapphire, Conviction 등이 참여했습니다. 발표일은 12/3이며, 라운드는 $26B와 $30B 두 가격의 트랑슈(분할 조달)로 나뉘어 있어 '$30B'는 최고가 기준입니다.",
+   "history": "올해 1월 $300M(밸류 $5B) → 6월 Series F $1.5B(두 트랑슈, $11B·$13B) → 이번 $30B로 6개월 만에 약 2.3배(6월 상단 기준)입니다.",
+   "metrics": "연환산 매출(ARR)이 직전 라운드 이후 3배가 됐다고 회사가 밝혔지만 절대 금액은 공개하지 않았습니다 [미확인](회사 주장). 직원 수도 확인하지 못했습니다 [미확인].",
+   "why": "<b>AI 비용의 무게중심이 '만드는 비용'에서 '굴리는 비용'으로 이동했다는 신호입니다.</b> 에이전트와 코딩 도구가 하루 종일 모델을 호출하면서 추론 수요가 폭증했고, 그 수혜를 모델 회사가 아닌 중립 인프라가 받는다는 논리입니다. 같은 주 고객사 Cognition이 $78B를 받은 것도 Baseten의 사용량 증가와 연결됩니다. 이번 라운드는 Tenstorrent(10월 $1.5B) 같은 추론 전용 칩 투자와 같은 흐름입니다. 리스크는 두 가지입니다. 매출 절대치가 공개되지 않았고, 대형 고객이 자체 인프라를 만들거나 클라우드 사업자·경쟁 추론 업체와 가격 경쟁을 벌일 수 있습니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["TechCrunch", "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"],
+    ["Baseten 블로그", "https://www.baseten.co/blog/announcing-our-series-g/"],
+    ["Axios Pro Rata", "https://www.axios.com/pro/all-deals/2026/12/03/pro-rata-premium-first-look"]
+   ]
+  },
+  {
+   "rank": 1,
+   "rank_estimated": false,
+   "name": "Cognition",
+   "site": "https://cognition.ai",
+   "sector": "AI 코딩 에이전트",
+   "amount_m": 3000,
+   "round": "미공개 (Crunchbase 기준, 3B 초과)",
+   "valuation": "$78B (신규 자금 포함 post)",
+   "lead": "Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir",
+   "hq": "미국 샌프란시스코 · 설립연도 [미확인]",
+   "what": "소프트웨어 개발을 맡기는 AI 에이전트 'Devin'을 만드는 회사입니다. 사람 개발자가 하나하나 시키는 코딩 보조 도구와 달리, 티켓을 주면 코드를 짜고 테스트하고 수정 요청까지 처리하는 '디지털 개발자'에 가깝습니다. 고객은 대형 기업의 개발 조직이고 Nvidia·Citigroup·Gap이 거론됩니다. Gap은 Devin이 웹사이트 문제를 고쳐 '수백만 달러의 매출'을 되찾았다고 밝혔습니다(고객 주장). 2025년 경쟁 코딩 도구 Windsurf를 인수했고, 돈은 좌석·사용량 기반 구독으로 법니다. 창업자 정보는 이번 출처에서 확인하지 못했습니다 [미확인].",
+   "funding": "Avenir, Founders Fund, General Catalyst, Khosla Ventures, Lightspeed가 리드 그룹으로 이름을 올렸습니다. Avenir는 지금까지 Cognition에 약 $10억을 넣었습니다. 발표일은 12/3이고, 일부 매체는 리드 구성을 다르게 적었습니다.",
+   "history": "5월 약 $1B(밸류 $26B) → 9월 $2B 이상(밸류 $48B) → 이번 $78B로 9월 대비 약 1.6배, 5월 대비 3배입니다. 올해만 세 번째 라운드입니다.",
+   "metrics": "ARR이 9월 $900M에서 12월 $1.4B 이상으로 늘었다고 합니다(회사 주장, 감사 전). 신규 밸류는 ARR의 약 56배입니다. 직원 수는 확인하지 못했습니다 [미확인].",
+   "why": "<b>AI 코딩이 'AI의 가장 큰 시장'이라는 베팅에 돈이 몰린 딜입니다.</b> Avenir 측은 이를 '가장 큰 AI 시장'이라고 표현했습니다. 트리거는 매출 가속(9월 $900M→$1.4B)과 업계 재편입니다. SpaceX가 8월 Cursor를 $60B에 인수한 뒤 Cognition에도 접근했지만 Cognition은 매각 대신 독립을 택했고, 그 선택에 $18B 더 높은 밸류가 붙었습니다. 같은 주 Baseten의 고객이기도 해서 '추론 인프라 → 에이전트' 흐름의 양 끝이 함께 움직였습니다. 리스크는 밸류가 ARR의 50배를 넘는다는 점과 Anthropic·OpenAI 등 모델사의 자체 코딩 에이전트와의 경쟁입니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["TheNextWeb", "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"],
+    ["Cognition 블로그", "https://cognition.com/blog/cognition-at-78b"],
+    ["Dealroom", "https://dealroom.co/news/178675-cognition-raises-3b-at-a-78b-valuation-tripling-its-price-in-seven-month/"],
+    ["Axios Pro Rata", "https://www.axios.com/pro/all-deals/2026/12/03/pro-rata-premium-first-look"]
+   ]
+  },
+  {
+   "rank": 3,
+   "rank_estimated": false,
+   "name": "Discovery Loop",
+   "site": null,
+   "sector": "AI 연구랩 (과학·연구 자동화)",
+   "amount_m": 1200,
+   "round": "Seed",
+   "valuation": "미공개 (사전 보도는 약 $10B이었으나 최종 발표에는 없음) [미확인]",
+   "lead": "Radical Ventures, Khosla Ventures",
+   "hq": "미국 실리콘밸리(도시 미특정) · 2026년 8월 출범",
+   "what": "AI로 연구 실험을 돌려 과학·기술의 성과를 더 빨리 내겠다는 공익법인(PBC) 형태의 AI 연구회사입니다. 공동창업자는 Google 수석과학자였던 Jeff Dean, Google 시니어 펠로 Sanjay Ghemawat, Google Brain 창립 멤버 Quoc Le, DeepMind의 Oriol Vinyals입니다. 어떤 제품을 팔지, 어떻게 돈을 벌지는 공개되지 않았고, 소수 기업에 초기 결과를 공유한 단계입니다. 직원은 약 400회 면접 끝에 뽑은 43명이며, 버전관리·분산 파일시스템·스케줄러까지 자체 인프라를 직접 만들었다고 합니다.",
+   "funding": "Radical Ventures와 Khosla Ventures가 공동 리드했습니다. Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet이 참여했고, Geoffrey Hinton·Yann LeCun·Fei-Fei Li 등 200명 이상의 엔젤이 들어왔습니다. 발표일은 12/2입니다.",
+   "history": "8월 출범 후 첫 공개 라운드이며 이전 조달 내역은 확인되지 않았습니다. 누적 조달은 이번 $1.2B입니다.",
+   "metrics": "공개 매출·제품은 없습니다. Dean은 \"1인당 생산성이 다른 곳보다 최소 10배\"라고 말했지만 근거 지표가 공개되지 않은 자기 주장입니다.",
+   "why": "<b>'스타 연구자 랩'에 시드 단계부터 10억 달러가 들어가는 네오랩(neolab) 붐이 이어진다는 신호입니다.</b> 투자자들은 제품이 아니라 4인의 이력과 '연구 자체를 자동화한다'는 옵션에 돈을 겁니다. 10월 Flapping Airplanes($1B)와 같은 구조이고, 같은 주 Cognition·Baseten의 대형 딜이 '매출로 증명하는 AI'였던 것과 대비됩니다. Alphabet이 모회사 격으로 지분에 참여한 점도 특징입니다. 리스크는 제품·수익 모델이 없다는 점, 인프라를 전부 직접 만드는 비용, 그리고 10배 생산성 주장이 검증되지 않았다는 점입니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["TechCrunch", "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"],
+    ["Wilson Sonsini", "https://www.wsgr.com/en/insights/wilson-sonsini-advises-discovery-loop-on-dollar12-billion-seed-funding.html"],
+    ["Axios Pro Rata", "https://www.axios.com/pro/all-deals/2026/12/03/pro-rata-premium-first-look"]
+   ]
+  },
+  {
+   "rank": 4,
+   "rank_estimated": false,
+   "name": "Covenant",
+   "site": null,
+   "sector": "국방 · 장거리 정밀타격 무기",
+   "amount_m": 500,
+   "round": "Series C",
+   "valuation": "$4B",
+   "lead": "Andreessen Horowitz",
+   "hq": "미국 워싱턴 D.C. (공장: 텍사스·독일 작센·이스라엘)",
+   "what": "저비용 장거리 정밀타격 시스템 'Anthem'(순항미사일 계열)을 대량 생산하겠다는 방산 스타트업입니다. 핵심 아이디어는 부품 대부분을 상용 기성품(COTS)으로 쓰고 자체 임무계획·지휘통제 소프트웨어를 붙여 '수천 발 단위 양산'을 가능하게 하는 것입니다. 고객은 미 육군(시험·인증용 OTA 계약)과 미 해군 신속능력실(해상형 개조, 약 $70M 규모, 분담금 포함)입니다. CEO는 Michael Kaufman이고, Kathleen Hicks와 Mike Garcia가 자문을 맡습니다. Anthem은 2025년 8월 첫 비행 후 200회 넘게 날았고, 주문 잔고는 약 $150M입니다(회사 주장).",
+   "funding": "a16z가 리드했고 8VC, Altimeter, Lightspeed, Lux, D1, Washington Harbour Partners가 참여했습니다. 보도 시점은 12/4입니다. 증설 목표는 매체마다 연 5,000발(이전 발표)과 3개국 합산 연 1만 발로 엇갈립니다.",
+   "history": "약 3개월 전 스텔스 해제와 함께 $250M 이상을 공개했고(a16z·Founders Fund·Lux·8VC 등, 3개 라운드), 이번 $500M으로 누적 약 $750M입니다(보도). 직전 밸류는 확인하지 못했습니다 [미확인].",
+   "metrics": "주문 약 $150M, 텍사스 공장(105,000평방피트, 9/9 개소), 독일·이스라엘 공장 가동 중이며 시리얼 생산은 2027년 1분기 시작 예정입니다. 모두 회사 주장입니다. 미공개 고객도 있다고 합니다.",
+   "why": "<b>국방 스타트업은 '양산 능력'에 투자받는 시대입니다.</b> 트리거는 미 육군·해군 계약과 3개국 공장 가동입니다. 시장은 고가 소수 정밀무기보다 저렴한 다량 무기 쪽으로 기울고 있습니다. Covenant는 첫 비행 약 1년, 스텔스 해제 약 3개월 만에 $4B 밸류를 받았습니다. 같은 흐름에 10월 Warhound·Xona, Anduril이 있습니다. 한 매체는 이 밸류가 '아직 일어나지 않은 양산'에 매겨졌다고 지적합니다. 리스크는 시리얼 생산 지연, 정부 예산·계약 의존, 공개된 사거리·가격·성능 수치가 없다는 점입니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["TheNextWeb", "https://thenextweb.com/news/covenant-anthem-stealth-exit-250m-texas-factory"],
+    ["Dealroom", "https://dealroom.co/news/179025-covenant-raises-500m-series-c-to-mass-produce-anthem-missile/"],
+    ["Calcalist", "https://www.calcalistech.com/ctechnews/article/bjkpyvgemg"]
+   ]
+  },
+  {
+   "rank": 5,
+   "rank_estimated": false,
+   "name": "TerraFirma",
+   "site": null,
+   "sector": "로봇 건설 (토목)",
+   "amount_m": 290,
+   "round": "Series B",
+   "valuation": "$2.9B",
+   "lead": "Felicis",
+   "hq": "미국 텍사스 오스틴 · 설립연도 [미확인]",
+   "what": "굴착기·불도저 같은 중장비에 센서와 제어 장치를 후장착해, 원격 조종사(게임을 하듯 운전하는 인력)와 AI 계획 소프트웨어로 토목 공사를 대신 해 주는 회사입니다. 로봇을 파는 것이 아니라 공사를 도급받아 직접 수행하는 '서비스형 로봇' 모델입니다. 고객은 공공·민간 개발 현장이고, 인력난과 숙련공 부족이 핵심 구매 이유입니다. 기존 장비 보유 대수는 약 80대로 두 배가 됐고, 올해 실제 매출 $90M 이상을 예상합니다(회사 보고, 2차 출처 인용). 창업자 정보는 확인하지 못했습니다 [미확인].",
+   "funding": "Felicis가 리드했습니다. 기존 투자자 Kleiner Perkins와 Bain Capital Ventures, Lithos, Trust Ventures, 137 Ventures, Riot, Katie Haun 등이 참여한 것으로 보도됐습니다. 발표일은 12/1이며 자금은 장비 확대, 새 장비 유형, 대형 프로젝트 수주에 씁니다.",
+   "history": "7월 Series A $100M(Kleiner Perkins 리드) → 약 5개월 만에 Series B $290M. 누적 약 $405M입니다. Series A 밸류는 확인하지 못해 상승 배수는 [미확인]입니다.",
+   "metrics": "장비 약 80대, 2026년 매출 $90M 이상 전망(회사 보고, 2차 출처 인용 [미확인]). 고객사 이름은 이번 출처에서 확인하지 못했습니다.",
+   "why": "<b>'로봇을 파는 회사'보다 '로봇으로 일을 대신하는 회사'에 자금이 몰린다는 신호입니다.</b> 건설은 인력 부족과 생산성 정체가 큰 산업이라, 장비 후장착과 원격 운용으로 자본 투입 대비 빠르게 매출을 내는 모델이 인정받았습니다. 리스크는 장비 구입·운영의 자본집약성, 현장 안전 사고, 2차 출처에 기댄 매출 수치입니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["Dealroom", "https://dealroom.co/news/177513-terrafirma-raises-290m-to-put-gamers-in-charge-of-bulldozers/"],
+    ["Axios Pro Rata", "https://www.axios.com/pro/all-deals/2026/12/01/pro-rata-premium-first-look"],
+    ["ARR Club", "https://www.arr.club/signal/terrafirma-raised-290m-series-b-at-2-9b-valuation-expects-90m-revenue-in-2026"]
+   ]
+  },
+  {
+   "rank": 6,
+   "rank_estimated": false,
+   "name": "Eon",
+   "site": null,
+   "sector": "AI 데이터 인프라 · 클라우드 백업",
+   "amount_m": 250,
+   "round": "미공개 (후기 단계) [미확인]",
+   "valuation": "$7B",
+   "lead": "Georgian",
+   "hq": "미국 뉴욕 (이스라엘 출신 창업팀) · 2024년 설립",
+   "what": "기업이 클라우드에 가진 데이터가 무엇이고 어디에 있고 어떻게 바뀌는지를 추적해, 보호·복구하고 AI에도 쓸 수 있게 해 주는 회사입니다. 본업은 변조 불가능한 백업에서 필요한 데이터만 골라 복구하는 데이터 보호입니다. 여기에 AI 에이전트에 최신 데이터를 공급하는 'Eon Yukon', 에이전트 테스트용 가상 회사를 만드는 'Eon Era'를 더했습니다. 고객은 SoFi(복구가 하루에서 5분 미만으로 단축)와 Rise(하루 2,000억 건 이상 광고 이벤트 처리)가 소개됐습니다. 창업자는 AWS에서 재해복구·마이그레이션 서비스를 만들던 Ofir Ehrlich, Gonen Stein, Ron Kimchi입니다.",
+   "funding": "Georgian이 리드했고 Swish Ventures가 상당한 규모로 참여했습니다. Sequoia, Lightspeed, Greenoaks, Elad Gil 등 기존 투자자도 들어왔습니다. 발표일은 12/1이며 자금은 해외 확장, 제품 개발, 인수에 쓴다고 현지 매체 Globes가 전했습니다.",
+   "history": "약 1년 전 Series D $300M(밸류 $4B) → $7B로 1.75배입니다. 당시 리드는 Elad Gil로 적은 곳과 Georgian으로 적은 곳이 엇갈립니다.",
+   "metrics": "ARR이 지난 1년간 10배 넘게 늘었다고 합니다(회사 주장, 절대 금액 미공개). 고객 수는 100곳 이상과 500곳으로 출처마다 다릅니다 [미확인].",
+   "why": "<b>AI 에이전트 시대에는 '내 데이터가 어디 있고 믿을 수 있는가'가 새로운 병목이라는 베팅입니다.</b> 에이전트는 최신·정확한 기업 데이터를 실시간으로 읽어야 하므로, 백업·카탈로그 회사가 'AI용 데이터 계층'으로 재정의되고 있습니다. 설립 2년 차에 $7B가 붙은 것은 ARR 10배 성장 때문이며, 같은 주 Baseten·Nuvacore와 함께 '모델 아래 층' 투자 흐름의 일부입니다. 리스크는 ARR 절대 수치가 없다는 점과 Rubrik·Cohesity 같은 기존 데이터 보호 강자와의 경쟁입니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["ARR Club", "https://www.arr.club/eon/eon-grew-arr-more-than-10x-in-a-year-and-raised-250m-at-a-7b-valuation"],
+    ["Georgian", "https://georgian.io/posts/why-georgian-invested-in-eon"],
+    ["Ynet", "https://www.ynetnews.com/business/article/rk4zsuayqx"]
+   ]
+  },
+  {
+   "rank": 6,
+   "rank_estimated": false,
+   "name": "Panthalassa",
+   "site": null,
+   "sector": "해상 파력 발전 AI 데이터센터",
+   "amount_m": 250,
+   "round": "Series B Plus (가속 라운드)",
+   "valuation": "약 $1.95B (WSJ 보도를 인용한 2차 출처) [미확인]",
+   "lead": "Resilience Reserve, ARENA Private Wealth, 8090 Industries, Hanwha Asset Management",
+   "hq": "미국 오리건 포틀랜드 · 설립연도 [미확인]",
+   "what": "바다에 띄운 거대한 부유체가 파도의 힘으로 전기를 만들고, 그 자리에서 AI 칩을 돌려 위성으로 결과를 보내는 '바다 위 데이터센터'를 개발합니다. 육상 데이터센터의 전력·부지·냉각 문제를 우회하겠다는 발상입니다. 지금은 시험선 'Ocean 3'(출력 약 30kW, GPU 탑재, WSJ 보도 인용)을 운영하고, 첫 상업용 유닛은 2027년을 목표로 합니다. CEO는 Garth Sheldon-Coulson입니다. 매출은 아직 없고 고객 계약도 확인되지 않았습니다 [미확인].",
+   "funding": "Crunchbase는 Resilience Reserve, ARENA Private Wealth, 8090 Industries, Hanwha Asset Management를 리드로 적었습니다. 12/3 CEO가 'Series B Plus' 가속 라운드 마감을 발표했다고 합니다. 이 명칭은 한 출처에만 나옵니다.",
+   "history": "5월 4일 Series B $140M(Peter Thiel 리드, John Doerr·Marc Benioff의 TIME Ventures·Max Levchin 참여) → 7개월 만에 $250M 추가. 올해만 약 $390M을 조달했습니다.",
+   "metrics": "공개 매출·고객은 없습니다. 시험선 Ocean 3 가동이 가장 구체적인 지표입니다(출력은 2차 출처).",
+   "why": "<b>AI의 병목이 칩이 아니라 '전력과 부지'라는 인식이 비전통 에너지 베팅으로 번진 딜입니다.</b> 데이터센터 전력 확보가 어려워지자 우주·해상 같은 대안 부지에 자금이 들어갑니다. 트리거는 Ocean 3 시험과 2027년 상업화 일정입니다. 한화자산운용 같은 전략·기관 자금이 들어온 점도 특징입니다. 리스크는 해상 운영·유지보수의 실증이 없다는 점, 위성 통신 의존, 시험선 30kW와 상업용 데이터센터 규모의 격차입니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["Data Center Dynamics", "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/"],
+    ["FourWeekMBA", "https://fourweekmba.com/ai-wave-powered-ai-startup-panthalassa-raises-250m-at-1-95b/"],
+    ["GeekWire (5월 Series B)", "https://www.geekwire.com/2026/data-centers-at-sea-oregons-panthalassa-nets-140m-led-by-peter-thiel"]
+   ]
+  },
+  {
+   "rank": 8,
+   "rank_estimated": false,
+   "name": "Nuvacore",
+   "site": null,
+   "sector": "AI 데이터센터 CPU",
+   "amount_m": 200,
+   "round": "Series A",
+   "valuation": "$2.2B 이상 (10월 보도는 약 $2.5B)",
+   "lead": "Coatue (Arm 전략투자, Sequoia 재참여)",
+   "hq": "미국 캘리포니아 산타클라라 · 2026년 설립 추정 [추정]",
+   "what": "AI 데이터센터용 서버 CPU(중앙처리장치)를 설계하는 칩 스타트업입니다. 엔비디아 GPU가 연산을 하고 CPU는 이를 지휘·보조하는데, AI 서버에서는 이 CPU의 전력 효율이 병목이 되고 있다는 판단입니다. 지금은 제품이 없고, 서버용 칩은 2~3년 뒤로 예상됩니다. 창업자 Gerard Williams III는 애플 칩 설계 책임자 출신으로, 전작 Nuvia를 2021년 Qualcomm에 $1.4B에 팔았습니다. 공동창업자는 John Bruno, Ram Srinivasan입니다. 고객과 매출은 없습니다.",
+   "funding": "Coatue가 리드했고 Arm이 전략투자자로 참여하며 Sequoia가 후속 참여했습니다. 단, Arm 참여는 보도마다 확정 여부가 다릅니다. Crunchbase는 'Arm 전략투자 예정'으로 적었고 라운드 최종 마감 여부도 일부 출처에서는 '마무리 중'입니다 [미확인]. 발표 시점은 11/30~12/1입니다.",
+   "history": "올해 초 시드(Sequoia 리드, 금액 미공개) → 이번 Series A $200M 이상. 10월 Reuters는 약 $2.5B 밸류를 보도했으나 최종은 $2.2B입니다. 상승 배수는 시드 밸류가 없어 [미확인]입니다.",
+   "metrics": "공개 지표가 없습니다. Bloomberg는 개발 착수 약 8개월째라고 전했고, 구매자를 설득하려면 기존 대비 30~50%의 성능 개선이 필요하다고 지적합니다.",
+   "why": "<b>'제품 없는 팀'에도 AI 칩·반도체 이력이 있으면 유니콘 밸류가 붙는 시장입니다.</b> AI 서버 전력 효율에 대한 수요가 크고, Arm 설계 기반 서버 CPU 경쟁(Google·Microsoft·Amazon 자체 칩)이 뜨거워진 점이 배경입니다. Arm이 직접 투자한 것은 서버 CPU 생태계 확장 의도로 읽힙니다. 같은 주 Baseten·Eon 딜과 함께 '모델 아래 층'의 일부이고, 10월 Tenstorrent의 칩 투자와도 같은 흐름입니다. 리스크는 테이프아웃(칩 제작 시작) 일정·파운드리·고객이 없다는 점, 그리고 Arm과의 라이선스 조건이 마진에 미칠 영향입니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["Value Add VC", "https://valueaddvc.com/pulse/nuvacore-200m-series-a-2-2b-valuation-coatue-arm-2026"],
+    ["Data Center Dynamics", "https://www.datacenterdynamics.com/en/news/ai-chip-startup-nuvacore-raises-200m-to-develop-energy-efficient-cpu/"],
+    ["Dealroom", "https://dealroom.co/news/177129-ex-apple-chip-team-s-nuvacore-raises-200m-at-2-2b-valuation/"]
+   ]
+  },
+  {
+   "rank": 8,
+   "rank_estimated": false,
+   "name": "Antidote Health",
+   "site": null,
+   "sector": "AI 건강보험 · 가상 1차 진료",
+   "amount_m": 200,
+   "round": "Series B (지분+신용 한도 혼합)",
+   "valuation": "$1.2B",
+   "lead": "Flint Capital",
+   "hq": "미국 뉴욕 (이스라엘 출신 텔레헬스) · 설립연도 [미확인]",
+   "what": "AI로 청구를 처리하고 건강 조언을 개인화하는 '가상 HMO(건강관리조직)' 보험사입니다. 미국 오바마케어(ACA) 규제 플랜을 팔고, 가입자는 자사 1차 진료 의사의 무제한 무료 원격 진료를 받습니다. 보험료는 가입자가, 의료비 절감 효과는 보험사가 가져가는 구조입니다. 공동창업자 겸 CEO는 Avihai Sodri입니다. 오하이오·애리조나에서 영업 중이며 2027년 텍사스·조지아로 확장합니다. 신규 가입이 2025년 400% 이상 늘었다고 합니다(회사 주장).",
+   "funding": "Flint Capital이 리드했습니다. 금액 $200M 중 지분과 신용 한도의 비중은 공개되지 않았습니다. 발표는 12/3 Axios Pro 단독 보도로 나왔고 Crunchbase가 합산 기준으로 목록에 넣었습니다.",
+   "history": "올해 초 Series A(BRM·TAU Capital 리드, 금액 미확인) → 밸류가 2배 이상 올랐습니다. 2024년 12월 $22M 초기 클로징을 포함해 이전 누적 조달은 약 $57M로 알려졌습니다 [미확인].",
+   "metrics": "2026년 매출이 8배 늘었고 현금흐름 흑자라고 회사가 밝혔습니다(회사 주장). 가입자 총수는 공개되지 않았습니다.",
+   "why": "<b>'AI 네이티브 보험사'가 의료비 상승기에 투자처가 됐다는 신호입니다.</b> ACA 기준 보험료가 2027년 2025년 대비 약 42% 오를 것으로 전망되는 상황에서, AI로 행정비와 진료 접근 비용을 줄이는 모델이 주목받습니다. 리스크는 지분·부채 비중이 불투명하다는 점, 400%·8배 성장이 새 주 확장에서도 유지될지, 의료비 손실률(보험금/보험료)이 공개되지 않았다는 점입니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["AI Weekly", "https://aiweekly.co/alerts/antidote-health-raises-200m-series-b-led-by-flint-capital-at-12b-for-ai-powered"],
+    ["Dealroom", "https://dealroom.co/news/178757-ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-led-by-f/"],
+    ["Calcalist", "https://www.calcalistech.com/ctechnews/article/yrejivai5"]
+   ]
+  },
+  {
+   "rank": 10,
+   "rank_estimated": false,
+   "name": "Vdyne",
+   "site": null,
+   "sector": "의료기기 (삼첨판 치환 시술)",
+   "amount_m": 167,
+   "round": "미공개 [미확인] (한 집계 사이트는 Series G로 표기)",
+   "valuation": "미공개",
+   "lead": "Vensana Capital",
+   "hq": "미국 미네소타 메이플그로브 · 설립연도 [미확인]",
+   "what": "심장의 삼첨판 폐쇄부전(판막이 덜 닫혀 피가 역류하는 병)을 개흉 없이 치료하는 경피적(catheter) 판막 치환 장치 'TriNova'를 개발합니다. 허벅지 혈관으로 카테터를 넣어 인공 판막을 심는 방식이고, 큰 판막 변형처럼 다른 치료가 어려운 해부 구조에 맞게 설계됐다고 회사는 말합니다. 고객은 병원·심장 시술팀이고, 승인 후 장치 판매로 돈을 법니다. 시장은 전 세계 7,000만 명, 미국 160만 명 이상으로 회사가 추산합니다. 아직 미국 판매 승인이 없는 임상 단계입니다. CEO는 Mike Buck입니다.",
+   "funding": "Vensana가 리드했고 Elevage Medical Technologies, Sprig Equity, NEA가 상당 금액으로 참여했습니다. 비공개 전략투자자와 최초 투자자 Jean Boulle MedTech도 들어왔습니다. 발표일은 12/1입니다.",
+   "history": "이전 조달 총액은 이번 출처에서 확인하지 못했습니다 [미확인].",
+   "metrics": "FDA가 4월 승인한 미국 확증 임상 TRIVITA(520명, Edwards의 Evoque와 직접 비교)가 7월 등록을 시작했고 예상 1차 종료는 2029년 6월입니다. 유럽 CE 마크용 VISTA 연구는 120명으로 2026년 말 1차 종료 예정입니다. 초기 6명 중 5명에서 이식에 성공했고 영구 심박조율기가 필요한 환자는 없었습니다(소규모 예비 결과).",
+   "why": "<b>벤처 자금이 '임상 확증 단계의 의료기기'에도 대형 라운드를 만든다는 신호입니다.</b> Edwards의 Evoque가 2024년 FDA 승인을 받아 삼첨판 치환 시장이 열렸고, Abbott의 TriClip(수선형)도 판매 중입니다. 시장이 검증되자 후발 주자가 '직접 비교 임상'을 위해 큰 자금을 모았습니다. Evoque 실사용 데이터에서 시술 후 심박조율기가 필요했던 비율이 15.9%라는 점이 TriNova의 차별화 포인트입니다. 리스크는 임상 결과가 2029년에야 나온다는 긴 일정, 6명 데이터의 한계, 승인 지연입니다.",
+   "sources": [
+    ["Crunchbase", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+    ["MedTech Dive", "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/"],
+    ["Fierce Biotech", "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech"],
+    ["CI Today", "https://citoday.com/news/vdyne-raises-167-million-to-advance-trinova-tricuspid-valve-replacement-system"]
+   ]
+  }
+ ],
+ "others": [
+  "<b>Databricks</b> — Bloomberg(12/2)에 따르면 TPG가 리드해 $2~3B을 프리머니 $232B 밸류로 조달하는 협상 중입니다. 8월 $190B 대비 약 22% 높고 확정이 아닙니다 [미확인](<a href=\"https://www.techzine.eu/news/data-management/146281/databricks-in-talks-for-a-new-investment/\">Techzine</a>).",
+  "<b>OpenAI</b> — Crunchbase 11월 집계에 $11B 첫 트랜치가 잡혔습니다. 목표는 $30B에서 $20B로 낮아졌고 투자자들에게 더 긴 확정 시간을 줬습니다(<a href=\"https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/\">Crunchbase</a>).",
+  "<b>Augment</b> — AI 화물·물류 소프트웨어, $100M Series B(Generation Investment Management 리드), 12/6 보도입니다. 출처 1건이라 세부는 [미확인]입니다.",
+  "<b>Fabric Health</b> — Series B 조달 중이라는 Axios Pro 단독 보도(12/4)가 있습니다. 금액·리드는 접근이 막혀 확인하지 못했습니다 [미확인](<a href=\"https://www.axios.com/pro/health-tech-deals/2026/12/04/fabric-health-fundraise-series-b\">Axios</a>).",
+  "<b>Anything</b> — 바이브코딩(자연어로 앱 만들기) 스타트업이 밸류 $100M을 받은 지 약 1년 만에 AI 앱 빌더를 종료합니다. 코딩 AI 시장이 1~2개 대형사로 쏠리는 반대편 신호입니다(<a href=\"https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/\">TechCrunch</a>)."
+ ],
+ "sectors": [
+  {
+   "name": "AI",
+   "stat": "약 $7.65B · Top 10 중 5건 (Panthalassa 별도)",
+   "text": "추론 인프라 Baseten($3B), 코딩 에이전트 Cognition($3B+), 연구랩 Discovery Loop($1.2B 시드), AI 데이터 Eon($250M), AI 서버 CPU Nuvacore($200M)를 합쳐 Top 10 금액의 약 84%입니다. 여기에 AI 데이터센터 전력 Panthalassa($250M)와 AI 건강보험 Antidote($200M)까지 AI 접점이 넓습니다. Top 10 밖에서는 Databricks가 TPG 주도로 $232B 밸류 협상 중이고 OpenAI는 목표를 $20B로 낮춘 채 $11B 첫 트랜치를 마쳤습니다. Crunchbase 11월 집계는 글로벌 $50B 중 AI가 $37B(75%)이고 $500M 이상 딜은 전부 AI 관련이었습니다. 11개 기업이 월 총액의 절반 이상을 가져가 집중도가 높습니다(<a href=\"https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/\">Crunchbase</a>)."
+  },
+  {
+   "name": "바이오 · 헬스",
+   "stat": "$367M · 2건 (Vdyne, Antidote Health)",
+   "text": "Top 10의 헬스는 의료기기 Vdyne($167M, 삼첨판 치환 임상)과 AI 건강보험 Antidote Health($200M, 지분+신용)입니다. 신약 쪽은 이번 주 Top 10에 없었습니다. Top 10 밖에서는 Axios Pro가 Fabric Health의 Series B 추진과 바이오 SPAC·Bayer $3B 베팅 소식을 전했으나 세부는 확인하지 못했습니다 [미확인]. 맥락으로 Crunchbase는 올해 바이오·AI 기업의 메가라운드가 약 $15B로 작년의 두 배 이상이라고 집계했고, 11월에는 Isomorphic Labs가 역대 최대 바이오 라운드를 기록했습니다(<a href=\"https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data\">Crunchbase</a>)."
+  },
+  {
+   "name": "국방 · 우주 · 하드테크",
+   "stat": "$790M · 2건 (Covenant, TerraFirma)",
+   "text": "Covenant($500M, Series C, 밸류 $4B)는 장거리 정밀타격 무기 양산에, TerraFirma($290M, 밸류 $2.9B)는 로봇 토목에 자금이 들어갔습니다. 두 딜 모두 제품 판매보다 '대량 생산·현장 수행 능력'에 베팅한다는 공통점이 있습니다. 11월에는 Shield AI가 $1B 이상 라운드를 받았고 Echodyne을 $1B 이상에 인수하는 등 방산 통합도 진행됐습니다(<a href=\"https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/\">Crunchbase 11월</a>). 우주 쪽 큰 딜은 이번 주 확인하지 못했습니다."
+  },
+  {
+   "name": "핀테크 · 커머스",
+   "stat": "이번 주 Top 10 없음",
+   "text": "Top 10에 핀테크·커머스 딜은 없었습니다. 눈에 띈 소식은 Stripe의 ArchAstro 인수(AI 코드 리뷰 스타트업, 조건 비공개)로, 결제사가 AI 개발 도구 역량을 사 오는 흐름입니다. Axios Pro 핀테크 뉴스레터는 Ziina의 신규 조달도 다뤘으나 세부는 확인하지 못했습니다 [미확인](<a href=\"https://www.axios.com/pro/fintech-deals/2026/12/05/fintech-deals-week-stripe-gtcr-a16z\">Axios</a>). 11월 집계에서도 핀테크는 별도 수치가 제시되지 않았습니다."
+  },
+  {
+   "name": "기후 · 에너지",
+   "stat": "$250M · 1건 (Panthalassa)",
+   "text": "Panthalassa($250M)는 파도로 전기를 만들어 해상에서 AI 컴퓨팅을 돌리는 모델로, 기후 기술이라기보다 'AI 전력 확보' 논리에 가깝습니다. 올해 누적 $390M을 조달했고 첫 상업용 유닛은 2027년 목표입니다. 이번 주 다른 큰 기후·에너지 딜은 확인하지 못했습니다. 맥락으로 11월 Crunchbase 집계는 에너지·위성·로봇 등에서 대형 라운드가 있었다고만 언급하고 금액은 밝히지 않았습니다."
+  }
+ ],
+ "stages": [
+  {
+   "stage": "시드 · 프리시드",
+   "deals": "Discovery Loop $1.2B (Radical·Khosla 공동 리드, 구글 출신 4인)",
+   "note": "메가 시드는 이름값이 만드는 예외입니다. Top 10 밖 일반 시드 딜은 이번 주 확인하지 못했습니다 [미확인]. Crunchbase Exclusive 시드 기사는 열지 못했습니다."
+  },
+  {
+   "stage": "시리즈 A",
+   "deals": "Nuvacore $200M (Coatue 리드, 밸류 $2.2B+)<br>TerraFirma는 7월 Series A $100M에서 5개월 만에 B로 이동",
+   "note": "제품이 없는 팀도 이력만으로 A에서 $2B대 밸류를 받습니다. 반대로 TerraFirma처럼 실적이 있으면 A에서 B까지 5개월이면 됩니다."
+  },
+  {
+   "stage": "시리즈 B~E · 성장",
+   "deals": "Baseten $3B (G) · Cognition $3B+<br>Covenant $500M (C) · TerraFirma $290M (B)<br>Panthalassa $250M (B Plus) · Eon $250M<br>Antidote $200M (B) · Vdyne $167M",
+   "note": "직전 라운드 대비 밸류가 크게 오른 딜이 많습니다(Baseten 6개월 2.3배, Cognition 3개월 1.6배, Eon 1년 1.75배, Antidote 2배 이상). 성장 자금은 매출·계약·임상이 보이는 회사에 집중됩니다."
+  }
+ ],
+ "stage_note": "Top 10 전부가 $167M 이상 메가라운드이고, 그중 $1B 이상은 3건(Baseten, Cognition, Discovery Loop)으로 합계 $7.2B(Top 10의 약 80%)입니다. 메가 시드는 Discovery Loop 1건, Series A급은 Nuvacore 1건입니다. Crunchbase 11월 집계에서는 11개 기업이 월 글로벌 펀딩 $50B의 절반 이상을 차지했습니다. 다만 11월 단계별(시드·초기·후기) 수치는 기사에서 확인하지 못했습니다 [미확인]. <b>\"소수 메가딜이 총액을 만들고, 그 메가딜의 대부분이 AI\"라는 구도가 11월에 이어 12월 첫 주에도 이어졌습니다.</b>",
+ "exits": [
+  "<b>이번 주 VC 지원 스타트업 인수</b> — Stripe가 ArchAstro를 인수했습니다(12월 초, 조건 비공개). 6월 프리시드 $6.2M(20VC·Kyber Knight·Homebrew)을 받은 시애틀 AI 코드 리뷰 스타트업으로, 팀 5명이 Stripe에 합류하고 CEO Vivek Sharma가 복귀합니다(<a href=\"https://geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant\">GeekWire</a>). 같은 주 Anything은 앱 빌더를 종료한다고 밝혔습니다.",
+  "<b>Anthropic IPO</b> — Crunchbase 11월 집계에 따르면 공모 총액은 $93.5B이고 Anthropic 수취액은 $91.6B(비용 차감 전)입니다. 별도로 Google·Nvidia가 각 $10B을 낸 $26B 사모 배정이 있었고, 정확한 상장일·공모가는 해당 기사에 없었습니다 [미확인]. 벤처 펀딩 통계에는 포함되지 않았습니다(<a href=\"https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/\">Crunchbase</a>).",
+  "<b>11월 엑시트 통계</b> — M&A 182건, 총 $34B로 올해 3번째로 큰 달입니다. $1B 이상 벤처 지원 기업 인수가 5건이었습니다(Decart→Amazon, Echodyne→Shield AI, Applied Compute→Palo Alto Networks, Cresta→Salesforce, Ollin Biosciences→Johnson & Johnson). Bending Spoons가 Intuit에서 Mailchimp를 기업가치 $3.68B에 인수하기로 했습니다.",
+  "<b>그 밖</b> — 이번 주 신규 VC 지원 IPO 가격 결정·상장은 확인하지 못했습니다 [미확인]. Axios Pro의 Core & Main–Harrington($2.05B), GTCR $15.7B 펀드 조성 등은 VC 지원 스타트업 엑시트가 아닙니다. Crunchbase는 2027년 IPO 후보 15곳(OpenAI·Anduril 등) 전망 기사를 냈습니다(<a href=\"https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord\">Crunchbase</a>)."
+ ],
+ "implications": [
+  "<b>돈은 AI '아래 층'으로 내려가고 있습니다.</b> Baseten(추론), Eon(데이터), Nuvacore(CPU), Panthalassa(전력)가 한 주에 동시에 큰 라운드를 받았습니다. 모델 경쟁이 치열해질수록 모델에 중립적인 인프라가 안정적인 투자처로 평가받는 구도입니다.",
+  "<b>밸류는 '매출 배수'가 아니라 '시장 지위'를 따라 움직이고 있습니다.</b> Cognition은 ARR의 약 56배(회사 주장), Discovery Loop은 제품 없이 $1.2B, Covenant는 양산 전 $4B를 받았습니다. 숫자가 검증되지 않은 딜일수록 금리·공모시장(Anthropic IPO 이후 흐름) 변화에 먼저 조정받을 수 있습니다.",
+  "<b>집중도가 매우 높아 총액만 보면 오해하기 쉽습니다.</b> Top 10의 66%가 두 회사에, 약 80%가 세 회사에 갔습니다. 11월에도 11개 기업이 월 총액의 절반을 차지했으므로 딜 수·단계·섹터 분산을 함께 봐야 시장 온도를 읽을 수 있습니다."
+ ],
+ "watch": [
+  "Databricks의 $2~3B 라운드(프리머니 $232B, TPG 리드 협상) 확정 여부와 최종 밸류. OpenAI의 $20B 목표 라운드 잔여 트랜치도 함께 봅니다.",
+  "Crunchbase 12월·연간 결산(1월 초)에서 2026년 글로벌 펀딩 총액, AI 비중, 메가라운드 집중도가 어떻게 정리되는지 확인합니다.",
+  "Baseten·Cognition·Covenant 등 이번 주 메가딜의 후속: Covenant의 2027년 1분기 시리얼 생산 일정, Cognition의 인수·경쟁 구도(SpaceX–Cursor).",
+  "Anthropic 상장 이후 AI 밸류에 미치는 영향과 2027년 IPO 후보(OpenAI·Anduril 등) 관련 신규 S-1 제출 소식."
+ ],
+ "sources": [
+  ["Crunchbase — 주간 Top 10 (12/4)", "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"],
+  ["Crunchbase — 11월 글로벌 펀딩 (12/3)", "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/"],
+  ["Crunchbase — 바이오 메가라운드", "https://news.crunchbase.com/health-wellness-biotech/ai-megarounds-big-deals-data"],
+  ["Crunchbase — 2027 IPO 후보 15곳", "https://news.crunchbase.com/public/ipo/startup-predictions-2027-openai-anduril-oura-whoop-discord"],
+  ["TechCrunch — Baseten", "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"],
+  ["TechCrunch — Discovery Loop", "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"],
+  ["TechCrunch — Anything 서비스 종료", "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"],
+  ["Baseten 블로그 — Series G", "https://www.baseten.co/blog/announcing-our-series-g/"],
+  ["Cognition 블로그 — $78B", "https://cognition.com/blog/cognition-at-78b"],
+  ["TheNextWeb — Cognition", "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"],
+  ["TheNextWeb — Covenant", "https://thenextweb.com/news/covenant-anthem-stealth-exit-250m-texas-factory"],
+  ["Dealroom — Covenant", "https://dealroom.co/news/179025-covenant-raises-500m-series-c-to-mass-produce-anthem-missile/"],
+  ["Dealroom — TerraFirma", "https://dealroom.co/news/177513-terrafirma-raises-290m-to-put-gamers-in-charge-of-bulldozers/"],
+  ["Dealroom — Nuvacore", "https://dealroom.co/news/177129-ex-apple-chip-team-s-nuvacore-raises-200m-at-2-2b-valuation/"],
+  ["Value Add VC — Nuvacore", "https://valueaddvc.com/pulse/nuvacore-200m-series-a-2-2b-valuation-coatue-arm-2026"],
+  ["ARR Club — Eon", "https://www.arr.club/eon/eon-grew-arr-more-than-10x-in-a-year-and-raised-250m-at-a-7b-valuation"],
+  ["Georgian — Why we invested in Eon", "https://georgian.io/posts/why-georgian-invested-in-eon"],
+  ["Data Center Dynamics — Panthalassa", "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/"],
+  ["AI Weekly — Antidote Health", "https://aiweekly.co/alerts/antidote-health-raises-200m-series-b-led-by-flint-capital-at-12b-for-ai-powered"],
+  ["MedTech Dive — Vdyne", "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/"],
+  ["Axios Pro Rata (12/1)", "https://www.axios.com/pro/all-deals/2026/12/01/pro-rata-premium-first-look"],
+  ["Axios Pro Rata (12/3)", "https://www.axios.com/pro/all-deals/2026/12/03/pro-rata-premium-first-look"],
+  ["Axios Pro — 핀테크 주간", "https://www.axios.com/pro/fintech-deals/2026/12/05/fintech-deals-week-stripe-gtcr-a16z"],
+  ["GeekWire — Stripe의 ArchAstro 인수", "https://geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant"],
+  ["Techzine — Databricks 협상", "https://www.techzine.eu/news/data-management/146281/databricks-in-talks-for-a-new-investment/"]
+ ],
+ "limits": "Crunchbase 주간 기사와 11월 월간 기사, TechCrunch(Baseten·Discovery Loop), TheNextWeb(Cognition·Covenant), MedTech Dive 등은 본문을 직접 열어 확인했습니다. Axios Pro 본문(12/1·12/3·12/5)은 접속이 막혀(403) 검색 요약으로 대체했고, Data Center Dynamics(Panthalassa)·FourWeekMBA(Baseten·Panthalassa) 본문도 403으로 막혀 검색 스니펫을 썼습니다. StrictlyVC는 검색 결과가 나오지 않아 반영하지 못했습니다. Crunchbase 주간 기사는 집계 기간을 명시하지 않아 발표일 기준으로 대상 주를 확인했습니다. Cognition·Eon·Vdyne의 라운드 단계, 여러 딜의 설립연도와 창업자, Baseten의 창업자·절대 ARR, Panthalassa 밸류($1.95B, 2차 출처 인용)는 [미확인]입니다. Nuvacore의 Arm 참여와 마감 여부, Eon의 직전 라운드 리드, Covenant의 증설 목표는 출처가 엇갈립니다. Discovery Loop 밸류와 Databricks·OpenAI 소식은 보도·협상 단계입니다. Crunchbase 11월 기사에는 단계별 수치가 없어 단계 통계는 비웠습니다. 매출·ARR·고객 수치는 대부분 회사 주장입니다."
+}
